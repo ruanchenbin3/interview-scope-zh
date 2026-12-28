@@ -1,0 +1,29 @@
+# Credentials & cookies
+*cookies*.txt
+*.cookies
+.env
+.env.*
+
+# Media & heavy outputs
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.wav
+*.m4a
+*.mp3
+*.vtt
+*.srt
+*.task
+*_analysis.json
+*.log
+downloads/
+output/
+work/
+
+# Python / OS / Editor
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
